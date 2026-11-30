@@ -12,7 +12,9 @@ This theme is based in the [alepimentel's ale](https://github.com/alepimentel/al
 
 Quick one-script install
 --------
-`curl -fsSL https://github.com/ljgonzalez1/alev-zsh/releases/download/v1.2/install-alev.sh | sh`
+```sh
+curl -fsSL https://github.com/ljgonzalez1/alev-zsh/releases/download/v1.2/install-zsh-alev.sh | sh
+```
 
 
 What does it show?
