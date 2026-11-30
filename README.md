@@ -69,7 +69,7 @@ Installation
     1. `ZSH_THEME="alev"` ⟶ Unicode. Recommended for dark terminal backgrounds.
     2. `ZSH_THEME="alev-light"` ⟶ Unicode. Recommended for light terminal backgrounds.
     3. `ZSH_THEME="alev-nf"` ⟶ Nerd font support. Recommended for dark terminal backgrounds (as God intended)
-    4. `ZSH_THEME="alev-nf-font"` ⟶ Nerd font support. Recommended for light terminal backgrounds.
+    4. `ZSH_THEME="alev-nf-light"` ⟶ Nerd font support. Recommended for light terminal backgrounds.
     5. `ZSH_THEME="alev-nf-uptime"` ⟶ Nerd font support and uptime info. Recommended for dark terminal backgrounds.
 
 
