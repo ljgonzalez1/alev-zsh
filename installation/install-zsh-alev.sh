@@ -307,9 +307,9 @@ normalize_dir() {
 
 ask() {
     while :; do
-        printf '%s [y/N]: ' "$1" >&2
+        printf '%s [Y/n]: ' "$1" >&2
         IFS= read -r reply <&3 || die 'Input was closed; cancelling the operation.'
-        case $reply in
+        case ${reply:-y} in
             y|Y|yes|Yes|YES) return 0 ;;
             ''|n|N|no|No|NO) return 1 ;;
             *) say 'Please answer y or n.' >&2 ;;
