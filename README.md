@@ -10,7 +10,7 @@ This theme is based in the [alepimentel's ale](https://github.com/alepimentel/al
 
 ---
 
-## Quick one-script install
+## 🥳 Quick one-script install
 --------
 With `curl`
 ```sh
