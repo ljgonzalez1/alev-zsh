@@ -14,12 +14,12 @@ This theme is based in the [alepimentel's ale](https://github.com/alepimentel/al
 --------
 With `curl`
 ```sh
-curl -fsSL https://github.com/ljgonzalez1/alev-zsh/releases/download/v1.3/install.sh | sh
+curl -fsSL https://github.com/ljgonzalez1/alev-zsh/releases/download/v1.4/install.sh | sh
 ```
 
 With `wget`
 ```sh
-wget -qO- https://github.com/ljgonzalez1/alev-zsh/releases/download/v1.3/install.sh | sh
+wget -qO- https://github.com/ljgonzalez1/alev-zsh/releases/download/v1.4/install.sh | sh
 ```
 
 What does it show?
