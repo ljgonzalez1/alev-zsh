@@ -2320,8 +2320,10 @@ __alev_terminal_columns() {
   emulate -L zsh
   local -i cols=${COLUMNS:-0}
   local size tty_cols
-  if [[ $_ALEV_WIDTH_CHECK_TTY == true && -o interactive && -n ${TTY:-} && -t 1 ]] && (( $+commands[stty] )); then
-    size=$(command stty size 2>/dev/null < "$TTY") || size=''
+  if [[ $_ALEV_WIDTH_CHECK_TTY == true && -o interactive && -t 1 ]] && (( $+commands[stty] )); then
+    # Query stdout, which is already open: after su, the device in $TTY still belongs to the previous
+    # user and cannot be opened by name.
+    { size=$(command stty size <&3) || size=''; } 3>&1 2>/dev/null
     tty_cols=${size##* }
     if [[ $tty_cols == <-> ]] && (( tty_cols > 0 && (cols <= 0 || tty_cols < cols) )); then
       cols=$tty_cols
